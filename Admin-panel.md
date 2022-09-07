@@ -1,1 +1,7 @@
-Welcome to the admin-panel wiki!
+Tech stack:
+ > TypeScript
+ > React
+ > JavaScript
+ > CSS
+ > Material UI
+
